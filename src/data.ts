@@ -4,7 +4,7 @@ export type Sent='neg'|'neu'|'pos';
 export type Platform='news'|'facebook'|'youtube'|'telegram'|'other';
 export type Pair=[string,string]; // [Arabic, English]
 export interface Item{id:number;platform:Platform;media:string;source:string;day:number;text:Pair;topic:TopicKey;sent:Sent;stance:'against'|'neutral'|'supportive';ev:Pair;reactions:number;comments:number;shares:number;views:number;author:string;story:string}
-export const APP_NAME:Pair=['٣٦٠° الذكاء الإعلامي','360° Media Intelligence'];
+export const APP_NAME:Pair=['رصد','360° Media Intelligence'];
 export const TOPICS:Record<TopicKey,Pair>={tax:['الضرائب','Taxes'],customs:['الجمارك','Customs'],debt:['الدين العام','Public Debt'],budget:['الموازنة','Budget'],pay:['المرتبات والمعاشات','Salaries & Pensions'],invest:['الاستثمار','Investment'],minister:['تصريحات الوزير','Minister Statements']};
 export const PLATFORMS:Platform[]=['news','facebook','youtube','telegram','other'];
 export const PLATFORM_LABEL:Record<Platform,Pair>={news:['أخبار','News'],facebook:['فيسبوك','Facebook'],youtube:['يوتيوب','YouTube'],telegram:['تيليجرام','Telegram'],other:['أخرى','Other']};
